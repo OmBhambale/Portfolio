@@ -164,7 +164,7 @@ export function Contact() {
             <Github size={20} />
           </a>
           <a
-            href="https://linkedin.com/in/ombhambale"
+            href="https://www.linkedin.com/in/om-bhambale"
             target="_blank"
             rel="noopener noreferrer"
             className="p-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-cyan-400 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
@@ -173,7 +173,7 @@ export function Contact() {
             <Linkedin size={20} />
           </a>
           <a
-            href="mailto:ombhambale@gmail.com"
+            href="mailto:ombhamble@gmail.com"
             className="p-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-cyan-400 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
             aria-label="Email"
           >
