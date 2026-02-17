@@ -63,12 +63,12 @@ src/
 4.  **Open in your browser:**
     Navigate to [http://localhost:3000](http://localhost:3000) to view your site.
 
-## ✍️ Customizing Your Data
+<!-- ## ✍️ Customizing Your Data
 
 To update the content (projects, skills, experience), edit the file:
 `src/lib/data.ts`
 
-This file exports objects and arrays that are used across the entire application. Simply update the values there, and the changes will reflect on the site immediately.
+This file exports objects and arrays that are used across the entire application. Simply update the values there, and the changes will reflect on the site immediately. -->
 
 ## 🧪 Scripts
 
